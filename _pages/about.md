@@ -99,7 +99,8 @@ Conference on Empirical Methods in Natural Language Processing **(EMNLP), 2025**
 
 - [Sketch-of-Thought: Efficient LLM Reasoning with Adaptive Cognitive-Inspired Sketching](https://arxiv.org/abs/2503.05179) \\
 Simon A. Aytes, **Jinheon Baek**, and Sung Ju Hwang \\
-Conference on Empirical Methods in Natural Language Processing **(EMNLP), 2025**
+Conference on Empirical Methods in Natural Language Processing **(EMNLP), 2025** \\
+**🏆 8th Most Influential EMNLP Paper** ([Paper Digest](https://www.paperdigest.org/2026/03/most-influential-emnlp-papers-2026-03-version/), 2026.03)
 
 - [Efficient Real-time Refinement of Language Model Text Generation](https://arxiv.org/abs/2501.07824) \\
 Joonho Ko, **Jinheon Baek**, and Sung Ju Hwang \\
