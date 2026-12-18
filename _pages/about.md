@@ -27,7 +27,7 @@ redirect_from:
 
 Previously, I worked as a research intern at **Google DeepMind (Gemini)** in 2024, as a research intern at **IBM Research** in 2024, as a research intern at **Microsoft Research** in 2023, and as an applied scientist II intern at **Amazon (Alexa AI)** in 2022, collaborating with wonderful mentors.
 
-**My primary research interest** lies in the area of machine learning for language, knowledge, and their intersections at scale. Previous work includes modeling interconnected data structures (texts and graphs), and retrieving them to augment language models for practical natural language applications. If interested, you may refer to my [Ph.D. Dissertation](/assets/files/phd_thesis.pdf), [Defense Slides](/assets/files/defense_slides.pdf), and earlier [Research Statement (updated Apr 2024)](/assets/files/rs.pdf).
+**My primary research interest** lies in machine learning for language and knowledge, with the goal of building AI systems that are both reliable and agentic. My work spans two axes: knowledge, where I contextualize models with what the world already knows, and discovery, where I build models that pursue what they do not yet know. If interested, you may refer to my [Recent Talk](/assets/files/talk.pdf) (KAIST AI Colloquium, 2026), [Ph.D. Dissertation](/assets/files/phd_thesis.pdf), [Defense Slides](/assets/files/defense_slides.pdf), and earlier [Research Statement (updated Apr 2024)](/assets/files/rs.pdf).
 
 If you are interested in or find alignment with my research, feel free to reach out for a coffee chat or potential collaboration. I am open to a conversation when timing works out ([see my availability here](https://calendar.google.com/calendar/u/0/embed?src=jinheon.baek@gmail.com&mode=week)).
 
@@ -35,16 +35,44 @@ If you are interested in or find alignment with my research, feel free to reach 
 
 (\* denotes the equal contribution; † denotes the equal advising)
 
+- [RunningTab: Direct Workspace Interaction with Environment-Side Tabs](https://arxiv.org/abs/2610.10444) \\
+**Jinheon Baek**, Soyeong Jeong, Yumin Choi, Dongsu Han, and Sung Ju Hwang \\
+arXiv preprint
+
 - [OmniRetrieval: Unified Retrieval across Heterogeneous Knowledge Sources](https://arxiv.org/abs/2605.29250) \\
 **Jinheon Baek**, Soyeong Jeong, Sangwoo Park, Woongyeong Yeo, Minki Kang, Patara Trirat, Heejun Lee, and Sung Ju Hwang \\
 arXiv preprint
 
-- [PREPING: Building Agent Memory without Tasks](https://arxiv.org/abs/2605.13880) \\
-Yumin Choi, Sangwoo Park, Minki Kang, **Jinheon Baek<sup>†</sup>**, and Sung Ju Hwang<sup>†</sup> \\
+- [EvoDuet: Bilevel Co-Evolution of Web Searching and Task Solving for Scientific Discovery](https://arxiv.org/abs/2609.40340) \\
+Young-Jun Lee, **Jinheon Baek**\*, Soyeong Jeong\*, Minki Kang\*, Seungyeon Jwa, Jonghyun Choi, Seungho Han, and Dongyeop Kang \\
 arXiv preprint
 
-- [It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs](https://arxiv.org/abs/2605.20258) \\
-Sangwoo Park\*, Woongyeong Yeo\*, Seanie Lee, Yumin Choi, Hyomin Lee, Kangsan Kim, **Jinheon Baek<sup>†</sup>**, Seong Joon Oh<sup>†</sup>, and Sung Ju Hwang<sup>†</sup> \\
+- [Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents](https://arxiv.org/abs/2611.14320) \\
+Yukyeong Lee\*, Yumin Choi\*, **Jinheon Baek<sup>†</sup>**, and Sung Ju Hwang<sup>†</sup> \\
+arXiv preprint
+
+- [Grounded Policy Learning for Computer Use Agents](https://arxiv.org/abs/2612.04357) \\
+Hyunseo Yang\*, Byungwoo Jeon\*, **Jinheon Baek<sup>†</sup>**, and Jinwoo Shin<sup>†</sup> \\
+arXiv preprint
+
+- [Knowing When Thinking Is Not Enough: Teaching Small Reasoning Models to Reason Beyond Their Parametric Knowledge](https://arxiv.org/abs/2609.34327) \\
+Chanuk Lee, Minki Kang, Sangwoo Park, Woongyeong Yeo, **Jinheon Baek<sup>†</sup>**, and Sung Ju Hwang<sup>†</sup> \\
+arXiv preprint
+
+- [Predicting Conformational Changes Induced by Biomolecular Interactions](https://doi.org/10.64898/2026.10.26.760299) \\
+Yeongnam Bae, **Jinheon Baek**, ..., Hyeongwoo Kim, ..., Woo Youn Kim, et al. \\
+bioRxiv preprint
+
+- [Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay](https://arxiv.org/abs/2610.27954) \\
+Byeonghun Bang\*, Sangwoo Park\*, **Jinheon Baek**, Kangsan Kim, Youngwan Lee, and Sung Ju Hwang \\
+arXiv preprint
+
+- [Let Agents Design How They Search: Automatic Interface Optimization for Agentic Search](https://arxiv.org/abs/2610.29250) \\
+Sangjune An\*, Jaeyoon Jung\*, Yumin Choi\*, **Jinheon Baek**, Junmo Cho, Sung Ju Hwang, and Hae Beom Lee \\
+arXiv preprint
+
+- [Bayesian Model Discovery with Language Models: Closing the Loop between Hypotheses and Experiments](https://arxiv.org/abs/2610.25747) \\
+JooKyung Yuh, Byungmin Park, Eunseo Choi, **Jinheon Baek**, Junmo Cho, Kyu Hyun Choi, Sung Ju Hwang, Kyong Hwan Jin<sup>†</sup>, and Hae Beom Lee<sup>†</sup> \\
 arXiv preprint
 
 - [TIDE: Proactive Multi-Problem Discovery via Template-Guided Iteration](https://arxiv.org/abs/2606.04743) \\
@@ -62,6 +90,22 @@ arXiv preprint
 - [Chain of Retrieval: Multi-Aspect Iterative Search Expansion and Post-Order Search Aggregation for Full Paper Retrieval](https://arxiv.org/abs/2507.10057) \\
 Sangwoo Park, **Jinheon Baek**, Soyeong Jeong, and Sung Ju Hwang \\
 arXiv preprint
+
+- [Surprising Success, Repeated Failure: Entropy-Guided Credit Assignment for Exploration in LLM Reasoning](https://arxiv.org/abs/2609.33781) \\
+Woongyeong Yeo, Minki Kang, Chanuk Lee, Sangwoo Park, **Jinheon Baek<sup>†</sup>**, and Sung Ju Hwang<sup>†</sup> \\
+International Conference on Learning Representations **(ICLR), 2027**
+
+- [Principia: Test-Time Hypotheses to Principle Construction for Scientific Discovery](https://arxiv.org/abs/2610.32195) \\
+Dongki Kim\*, Sangwoo Park\*, **Jinheon Baek**, Soyeong Jeong, and Sung Ju Hwang \\
+International Conference on Learning Representations **(ICLR), 2027**
+
+- [It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs](https://arxiv.org/abs/2605.20258) \\
+Sangwoo Park\*, Woongyeong Yeo\*, Seanie Lee, Yumin Choi, Hyomin Lee, Kangsan Kim, **Jinheon Baek<sup>†</sup>**, Seong Joon Oh<sup>†</sup>, and Sung Ju Hwang<sup>†</sup> \\
+Conference on Neural Information Processing Systems **(NeurIPS), 2026**
+
+- [PREPING: Zero-Task Agent Memory Construction via Self-Practice](https://arxiv.org/abs/2605.13880) \\
+Yumin Choi, Sangwoo Park, Minki Kang, **Jinheon Baek<sup>†</sup>**, and Sung Ju Hwang<sup>†</sup> \\
+Conference on Neural Information Processing Systems **(NeurIPS), 2026**
 
 - [Rethinking Reward Models for Multi-Domain Test-Time Scaling](https://arxiv.org/abs/2510.00492) \\
 Dong Bok Lee\*, Seanie Lee\*, Sangwoo Park, Minki Kang, **Jinheon Baek**, ..., Jinyu Wang, Jingjing Fu, Sung Ju Hwang, Jiang Bian, and Lei Song \\
